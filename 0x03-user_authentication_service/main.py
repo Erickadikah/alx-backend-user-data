@@ -4,6 +4,8 @@ Main file
 """
 from auth import Auth
 
+import utils.transport
+import utils.session
 email = 'bob@bob.com'
 password = 'MyPwdOfBob'
 auth = Auth()
